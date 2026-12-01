@@ -54,12 +54,18 @@
       "observed_at": "2026-11-30T03:02:27Z",
       "price_aud": 135.0,
       "url": "https://www.on.com/en-au/products/cloudmonster-void-3mf1067/mens/alloy-glacier-shoes-3MF10671014"
+    },
+    {
+      "in_stock": true,
+      "observed_at": "2026-12-01T10:17:54Z",
+      "price_aud": 140.0,
+      "url": "https://www.on.com/en-au/products/cloudmonster-void-m-3mg1091/mens/iceberg-tin-shoes-3MG10914415"
     }
   ],
-  "image_path": "images/a29f073729750c7f.png",
+  "image_path": "images/9986402e865a8bdf.png",
   "product_key": "on/cloudmonster-void",
   "retailer": "on_au",
   "size": "US M8",
   "title": "Cloudmonster Void",
-  "url": "https://www.on.com/en-au/products/cloudmonster-void-3mf1067/mens/alloy-glacier-shoes-3MF10671014"
+  "url": "https://www.on.com/en-au/products/cloudmonster-void-m-3mg1091/mens/iceberg-tin-shoes-3MG10914415"
 }
