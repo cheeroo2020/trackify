@@ -1,0 +1,17 @@
+{
+  "category": "sneakers",
+  "history": [
+    {
+      "in_stock": true,
+      "observed_at": "2026-12-02T17:08:23Z",
+      "price_aud": 280.0,
+      "url": "https://www.on.com/en-au/products/the-roger-clubhouse-pro-2-m-3mg3007/mens/white-ivory-shoes-3MG30070924"
+    }
+  ],
+  "image_path": "images/250353395c145cb1.png",
+  "product_key": "on/the-roger-clubhouse-pro-2",
+  "retailer": "on_au",
+  "size": "US M8",
+  "title": "THE ROGER Clubhouse Pro 2",
+  "url": "https://www.on.com/en-au/products/the-roger-clubhouse-pro-2-m-3mg3007/mens/white-ivory-shoes-3MG30070924"
+}

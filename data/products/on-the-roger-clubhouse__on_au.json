@@ -24,12 +24,18 @@
       "observed_at": "2026-11-16T01:29:03Z",
       "price_aud": 165.0,
       "url": "https://www.on.com/en-au/products/the-roger-clubhouse-3mf1054/mens/white-chalk-shoes-3MF10544880"
+    },
+    {
+      "in_stock": true,
+      "observed_at": "2026-12-02T17:08:22Z",
+      "price_aud": 240.0,
+      "url": "https://www.on.com/en-au/products/the-roger-clubhouse-3mf1054/mens/black-white-shoes-3MF10540299"
     }
   ],
-  "image_path": "images/9902f120dcb65220.png",
+  "image_path": "images/22127c0d587918c5.png",
   "product_key": "on/the-roger-clubhouse",
   "retailer": "on_au",
   "size": "US M8",
   "title": "THE ROGER Clubhouse",
-  "url": "https://www.on.com/en-au/products/the-roger-clubhouse-3mf1054/mens/white-chalk-shoes-3MF10544880"
+  "url": "https://www.on.com/en-au/products/the-roger-clubhouse-3mf1054/mens/black-white-shoes-3MF10540299"
 }

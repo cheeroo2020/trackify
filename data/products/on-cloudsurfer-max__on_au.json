@@ -48,12 +48,18 @@
       "observed_at": "2026-12-01T10:17:57Z",
       "price_aud": 140.0,
       "url": "https://www.on.com/en-au/products/cloudsurfer-max-m-3mf3043/mens/asphalt-ice-shoes-3MF30433396"
+    },
+    {
+      "in_stock": true,
+      "observed_at": "2026-12-02T17:08:12Z",
+      "price_aud": 280.0,
+      "url": "https://www.on.com/en-au/products/cloudsurfer-max-m-3mf3043/mens/black-eclipse-shoes-3MF30430106"
     }
   ],
-  "image_path": "images/fe5baee9f373b5df.png",
+  "image_path": "images/1d65ff2d84e24f85.png",
   "product_key": "on/cloudsurfer-max",
   "retailer": "on_au",
   "size": "US M8",
   "title": "Cloudsurfer Max",
-  "url": "https://www.on.com/en-au/products/cloudsurfer-max-m-3mf3043/mens/asphalt-ice-shoes-3MF30433396"
+  "url": "https://www.on.com/en-au/products/cloudsurfer-max-m-3mf3043/mens/black-eclipse-shoes-3MF30430106"
 }

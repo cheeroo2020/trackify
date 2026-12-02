@@ -1,0 +1,17 @@
+{
+  "category": "sneakers",
+  "history": [
+    {
+      "in_stock": true,
+      "observed_at": "2026-12-02T17:08:23Z",
+      "price_aud": 270.0,
+      "url": "https://www.on.com/en-au/products/the-roger-wildcard-lc-m-3mg3121/mens/white-indigo-shoes-3MG31210629"
+    }
+  ],
+  "image_path": "images/736b1eefa137f668.png",
+  "product_key": "on/the-roger-wildcard-lc",
+  "retailer": "on_au",
+  "size": "US M8",
+  "title": "THE ROGER Wildcard LC",
+  "url": "https://www.on.com/en-au/products/the-roger-wildcard-lc-m-3mg3121/mens/white-indigo-shoes-3MG31210629"
+}

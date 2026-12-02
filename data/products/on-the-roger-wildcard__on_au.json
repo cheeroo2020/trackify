@@ -1,0 +1,17 @@
+{
+  "category": "sneakers",
+  "history": [
+    {
+      "in_stock": true,
+      "observed_at": "2026-12-02T17:08:25Z",
+      "price_aud": 260.0,
+      "url": "https://www.on.com/en-au/products/the-roger-wildcard-m-3mg1037/mens/ivory-sand-shoes-3MG10371217"
+    }
+  ],
+  "image_path": "images/92cbefbed59fe349.png",
+  "product_key": "on/the-roger-wildcard",
+  "retailer": "on_au",
+  "size": "US M8",
+  "title": "THE ROGER Wildcard",
+  "url": "https://www.on.com/en-au/products/the-roger-wildcard-m-3mg1037/mens/ivory-sand-shoes-3MG10371217"
+}
