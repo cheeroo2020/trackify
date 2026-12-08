@@ -1,1 +1,12 @@
-[]
+[
+  {
+    "product_key": "on/cloudsurfer-next",
+    "retailer": "foot_locker_au",
+    "title": "Cloudsurfer Next",
+    "url": "https://www.footlocker.com.au/en/product/on-cloudsurfer-next-men-shoes/244207415704.html",
+    "new_price": 99.95,
+    "previous_low": 109.95,
+    "reason": "new-all-time-low",
+    "drop_pct": null
+  }
+]

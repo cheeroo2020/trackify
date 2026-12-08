@@ -78,6 +78,12 @@
       "observed_at": "2026-12-07T02:57:02Z",
       "price_aud": 109.95,
       "url": "https://www.footlocker.com.au/en/product/on-cloudsurfer-next-men-shoes/244207415704.html"
+    },
+    {
+      "in_stock": true,
+      "observed_at": "2026-12-08T07:21:02Z",
+      "price_aud": 99.95,
+      "url": "https://www.footlocker.com.au/en/product/on-cloudsurfer-next-men-shoes/244207415704.html"
     }
   ],
   "image_path": "images/e592acde03d4fba7.jpg",
