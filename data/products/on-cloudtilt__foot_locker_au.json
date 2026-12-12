@@ -9,7 +9,7 @@
     },
     {
       "in_stock": true,
-      "observed_at": "2026-12-11T11:14:01Z",
+      "observed_at": "2026-12-12T11:34:43Z",
       "price_aud": 179.95,
       "url": "https://www.footlocker.com.au/en/product/on-cloudtilt-men-shoes/244210127304.html"
     }
@@ -19,5 +19,5 @@
   "retailer": "foot_locker_au",
   "size": "US M8",
   "title": "Cloudtilt",
-  "url": "https://www.footlocker.com.au/en/product/on-cloudtilt-men-shoes/244210129904.html"
+  "url": "https://www.footlocker.com.au/en/product/on-cloudtilt-men-shoes/244210127304.html"
 }
