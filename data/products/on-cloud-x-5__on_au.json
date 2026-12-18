@@ -6,12 +6,18 @@
       "observed_at": "2026-12-17T01:57:54Z",
       "price_aud": 260.0,
       "url": "https://www.on.com/en-au/products/cloud-x-5-m-3mg3008/mens/black-black-shoes-3MG30081043"
+    },
+    {
+      "in_stock": true,
+      "observed_at": "2026-12-18T01:03:47Z",
+      "price_aud": 280.0,
+      "url": "https://www.on.com/en-au/products/cloud-x-5-m-3mh1108/mens/latte-misture-shoes-3MH11086174"
     }
   ],
-  "image_path": "images/3c36ba52d5f0145b.png",
+  "image_path": "images/b98958393f34e78f.png",
   "product_key": "on/cloud-x-5",
   "retailer": "on_au",
   "size": "US M8",
   "title": "Cloud X 5",
-  "url": "https://www.on.com/en-au/products/cloud-x-5-m-3mg3008/mens/black-black-shoes-3MG30081043"
+  "url": "https://www.on.com/en-au/products/cloud-x-5-m-3mh1108/mens/latte-misture-shoes-3MH11086174"
 }

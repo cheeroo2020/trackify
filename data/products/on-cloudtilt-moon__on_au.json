@@ -6,12 +6,18 @@
       "observed_at": "2026-12-17T01:58:14Z",
       "price_aud": 300.0,
       "url": "https://www.on.com/en-au/products/cloudtilt-moon-m-3mf3067/mens/black-black-shoes-3MF30671043"
+    },
+    {
+      "in_stock": true,
+      "observed_at": "2026-12-18T01:03:55Z",
+      "price_aud": 310.0,
+      "url": "https://www.on.com/en-au/products/cloudtilt-moon-m-3mh1107/mens/moor-mystere-shoes-3MH11075804"
     }
   ],
-  "image_path": "images/bd252ce09cd66dfd.png",
+  "image_path": "images/66732515f24e9b5d.png",
   "product_key": "on/cloudtilt-moon",
   "retailer": "on_au",
   "size": "US M8",
   "title": "Cloudtilt Moon",
-  "url": "https://www.on.com/en-au/products/cloudtilt-moon-m-3mf3067/mens/black-black-shoes-3MF30671043"
+  "url": "https://www.on.com/en-au/products/cloudtilt-moon-m-3mh1107/mens/moor-mystere-shoes-3MH11075804"
 }
