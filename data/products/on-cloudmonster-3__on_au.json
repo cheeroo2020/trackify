@@ -36,9 +36,15 @@
       "observed_at": "2026-12-18T01:04:13Z",
       "price_aud": 290.0,
       "url": "https://www.on.com/en-au/products/cloudmonster-3-m-3mg1005/mens/black-black-shoes-3MG10051043"
+    },
+    {
+      "in_stock": true,
+      "observed_at": "2026-12-19T00:57:23Z",
+      "price_aud": 170.0,
+      "url": "https://www.on.com/en-au/products/cloudmonster-3-m-3mg1005/mens/black-black-shoes-3MG10051043"
     }
   ],
-  "image_path": "images/73ddeb93ee8a8979.png",
+  "image_path": "images/bc07c7deee6cbcc2.png",
   "product_key": "on/cloudmonster-3",
   "retailer": "on_au",
   "size": "US M8",
