@@ -18,9 +18,15 @@
       "observed_at": "2026-12-22T02:56:18Z",
       "price_aud": 280.0,
       "url": "https://www.on.com/en-au/products/cloudswift-amp-m-3mg1046/mens/black-black-shoes-3MG10461043"
+    },
+    {
+      "in_stock": true,
+      "observed_at": "2026-12-23T01:51:21Z",
+      "price_aud": 195.0,
+      "url": "https://www.on.com/en-au/products/cloudswift-amp-m-3mg1046/mens/glacier-apollo-shoes-3MG10463377"
     }
   ],
-  "image_path": "images/509f60946a0ce5f1.png",
+  "image_path": "images/e402a665545b7192.png",
   "product_key": "on/cloudswift-amp",
   "retailer": "on_au",
   "size": "US M8",
