@@ -1,1 +1,12 @@
-[]
+[
+  {
+    "product_key": "on/cloudmonster-1",
+    "retailer": "on_au",
+    "title": "Cloudmonster 1",
+    "url": "https://www.on.com/en-au/products/cloudmonster-1-m-3mf3074/mens/ox-ember-shoes-3MF30745350",
+    "new_price": 140.0,
+    "previous_low": 270.0,
+    "reason": "new-all-time-low",
+    "drop_pct": null
+  }
+]
