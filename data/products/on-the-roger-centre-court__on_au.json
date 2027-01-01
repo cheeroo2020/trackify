@@ -54,12 +54,18 @@
       "observed_at": "2026-12-31T02:02:18Z",
       "price_aud": 180.0,
       "url": "https://www.on.com/en-au/products/the-roger-centre-court-m-3mg1048/mens/ivory-fern-shoes-3MG10486046"
+    },
+    {
+      "in_stock": true,
+      "observed_at": "2027-01-01T02:18:54Z",
+      "price_aud": 300.0,
+      "url": "https://www.on.com/en-au/products/the-roger-centre-court-m-3mg1048/mens/black-black-shoes-3MG10481043"
     }
   ],
-  "image_path": "images/b7bb1347a4d7fd06.png",
+  "image_path": "images/db87931477ca7af0.png",
   "product_key": "on/the-roger-centre-court",
   "retailer": "on_au",
   "size": "US M8",
   "title": "THE ROGER Centre Court",
-  "url": "https://www.on.com/en-au/products/the-roger-centre-court-m-3mg1048/mens/ivory-fern-shoes-3MG10486046"
+  "url": "https://www.on.com/en-au/products/the-roger-centre-court-m-3mg1048/mens/black-black-shoes-3MG10481043"
 }
