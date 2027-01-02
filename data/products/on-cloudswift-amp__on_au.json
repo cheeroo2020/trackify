@@ -24,12 +24,18 @@
       "observed_at": "2027-01-01T02:17:50Z",
       "price_aud": 195.0,
       "url": "https://www.on.com/en-au/products/cloudswift-amp-m-3mg1046/mens/glacier-apollo-shoes-3MG10463377"
+    },
+    {
+      "in_stock": true,
+      "observed_at": "2027-01-02T02:19:13Z",
+      "price_aud": 280.0,
+      "url": "https://www.on.com/en-au/products/cloudswift-amp-m-3mg1046/mens/grain-olive-shoes-3MG10465173"
     }
   ],
-  "image_path": "images/e402a665545b7192.png",
+  "image_path": "images/d24b098e2d835c7c.png",
   "product_key": "on/cloudswift-amp",
   "retailer": "on_au",
   "size": "US M8",
   "title": "Cloudswift Amp",
-  "url": "https://www.on.com/en-au/products/cloudswift-amp-m-3mg1046/mens/glacier-apollo-shoes-3MG10463377"
+  "url": "https://www.on.com/en-au/products/cloudswift-amp-m-3mg1046/mens/grain-olive-shoes-3MG10465173"
 }
